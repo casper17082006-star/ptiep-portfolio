@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phạm Minh Tiệp — Talent Acquisition &amp; Employer Branding</title>
+  <meta
+    name="description"
+    content="Portfolio of Phạm Minh Tiệp, International Economics student at Foreign Trade University (GPA 3.75/4.0, IELTS 7.5), focused on Talent Acquisition, Employer Branding, and Event Operations."
+  />
+  <meta name="author" content="Phạm Minh Tiệp" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B5D56" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Phạm Minh Tiệp — Talent Acquisition &amp; Employer Branding" />
+  <meta
+    property="og:description"
+    content="Foreign Trade University student (GPA 3.75/4.0, IELTS 7.5) with hands-on experience in candidate screening, mentoring, internal communications, and national competition operations."
+  />
+
+  <!-- Fonts with full Vietnamese diacritic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230B5D56'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='24' fill='%23FFFFFF'%3EPMT%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data (phone intentionally omitted) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Phạm Minh Tiệp",
+      "email": "mailto:tieppm.work@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cầu Giấy, Hà Nội",
+        "addressCountry": "VN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Foreign Trade University"
+      },
+      "sameAs": ["https://www.linkedin.com/in/tieppham/"],
+      "knowsLanguage": ["Vietnamese", "English"]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Phạm Minh Tiệp Home">
+        <span class="brand-mark" aria-hidden="true">PMT</span>
+        <span class="brand-name">Phạm Minh Tiệp</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="navExperience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="navProjects">Case Studies</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="navSkills">Capabilities</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+
+        <a
+          href="./Ph%E1%BA%A1m%20Minh%20Ti%E1%BB%87p%20-%20CV.pdf"
+          download="Pham-Minh-Tiep-CV.pdf"
+          class="btn btn-sm btn-primary header-cv-btn"
+          data-i18n="downloadCv"
+        >
+          Download CV
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link" data-i18n="navAbout">About</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-i18n="navExperience">Experience</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-i18n="navProjects">Case Studies</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-i18n="navSkills">Capabilities</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <a
+            href="./Ph%E1%BA%A1m%20Minh%20Ti%E1%BB%87p%20-%20CV.pdf"
+            download="Pham-Minh-Tiep-CV.pdf"
+            class="btn btn-primary btn-full"
+            data-i18n="downloadCv"
+          >
+            Download CV
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Editorial Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="availability-line" data-enter style="--d: 0">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroAvailability">Open to Talent Acquisition &amp; Employer Branding Internships</span>
+          </p>
+
+          <h1 class="hero-title" data-enter style="--d: 1">Phạm Minh Tiệp</h1>
+          <p class="hero-headline" data-enter style="--d: 2" data-i18n="heroRoleLine">
+            Talent Acquisition &amp; Employer Branding, grounded in International Economics.
+          </p>
+          <p class="hero-summary" data-enter style="--d: 3" data-i18n="heroSummary">
+            Third-year International Economics student at Foreign Trade University (GPA 3.75/4.0, IELTS 7.5). Hands-on background in applicant screening, candidate mentoring, internal fanpage management, and national-scale competition operations.
+          </p>
+
+          <div class="hero-cta" data-enter style="--d: 4">
+            <a href="#projects" class="btn btn-primary" data-i18n="ctaViewProjects">Explore Case Studies</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContactMe">Get in Touch</a>
+          </div>
+
+          <ul class="hero-quick-links" aria-label="Direct contact links" data-enter style="--d: 5">
+            <li>
+              <a href="mailto:tieppm.work@gmail.com" class="quick-link">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                <span>tieppm.work@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/tieppham/" target="_blank" rel="noopener noreferrer" class="quick-link">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>linkedin.com/in/tieppham</span>
+              </a>
+            </li>
+            <li class="quick-link quick-link-static">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+              <span data-i18n="locationShort">Cầu Giấy, Hà Nội</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Candidate Dossier Ledger + Recruitment Funnel Visual -->
+        <aside class="hero-dossier" aria-label="Candidate Dossier" data-enter style="--d: 2">
+          <div class="dossier-header">
+            <h2 class="dossier-title" data-i18n="dossierTitle">Candidate Dossier</h2>
+            <p class="dossier-sub" data-i18n="dossierSub">Foreign Trade University, Class of 2028</p>
+          </div>
+
+          <dl class="dossier-ledger" id="dossier-ledger"></dl>
+
+          <div class="dossier-funnel">
+            <h3 class="funnel-heading" data-i18n="funnelTitle">IBC FTU Recruitment Track</h3>
+            <div class="funnel-bars" id="funnel-bars"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Profile & Academic Foundation -->
+    <section class="section section-surface" id="about">
+      <div class="container">
+        <div class="section-header-rule">
+          <h2 class="section-title" data-i18n="aboutTitle">Profile &amp; Academic Foundation</h2>
+        </div>
+
+        <div class="about-spread">
+          <div class="about-narrative-col">
+            <p class="lead-text" data-i18n="aboutLead"></p>
+            <p class="body-text" data-i18n="aboutBody"></p>
+
+            <div class="academic-record" id="academic-record"></div>
+          </div>
+
+          <div class="pillars-col">
+            <h3 class="subsection-heading" data-i18n="pillarsHeading">Core Focus Areas</h3>
+            <div class="pillars-ledger" id="about-pillars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title" data-i18n="experienceTitle">Experience</h2>
+            <p class="section-subtitle" data-i18n="experienceSubtitle">
+              Chronological record across club HR leadership, corporate reception, and English advisory.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter experience by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-tab" data-filter="hr" role="tab" aria-selected="false" data-i18n="filterHr">HR &amp; Club Leadership</button>
+            <button type="button" class="filter-tab" data-filter="advisory" role="tab" aria-selected="false" data-i18n="filterAdvisory">Advisory &amp; Teaching</button>
+          </div>
+        </div>
+
+        <div class="experience-ledger" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- 4. Selected Case Studies -->
+    <section class="section section-surface" id="projects">
+      <div class="container">
+        <div class="section-header-rule">
+          <h2 class="section-title" data-i18n="projectsTitle">Selected Case Studies</h2>
+          <p class="section-subtitle" data-i18n="projectsSubtitle">
+            Key initiatives across recruitment mentoring, multi-department event operations, internal communications, and international delegation hosting.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Verified Outcomes Band & Capabilities -->
+    <section class="section-outcomes" id="skills">
+      <div class="outcomes-band">
+        <div class="container">
+          <div class="outcomes-strip" id="metrics-band"></div>
+        </div>
+      </div>
+
+      <div class="section capabilities-area">
+        <div class="container">
+          <div class="section-header-rule">
+            <h2 class="section-title" data-i18n="skillsTitle">Capabilities &amp; Tools</h2>
+            <p class="section-subtitle" data-i18n="skillsSubtitle">
+              Practical recruitment foundations, communication tools, and verified milestones from university and club work.
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section class="section section-surface" id="contact">
+      <div class="container">
+        <div class="section-header-rule">
+          <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
+          <p class="section-subtitle" data-i18n="contactSubtitle">
+            Available for Talent Acquisition, Employer Branding, and HR internships or entry-level roles in Hanoi and remote-friendly teams.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <h3 class="contact-panel-title" data-i18n="contactDetailsTitle">Direct Channels</h3>
+            <ul class="contact-details-list">
+              <li>
+                <span class="contact-label" data-i18n="labelEmail">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:tieppm.work@gmail.com" class="contact-link">tieppm.work@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-copy="tieppm.work@gmail.com" data-i18n="copyBtn">
+                    Copy
+                  </button>
+                </div>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <div class="contact-value-row">
+                  <a
+                    href="https://www.linkedin.com/in/tieppham/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link"
+                  >
+                    linkedin.com/in/tieppham/
+                  </a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-label" data-i18n="labelLocation">Location</span>
+                <div class="contact-value-row">
+                  <span class="contact-static" data-i18n="locationShort">Cầu Giấy, Hà Nội</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-cv-row">
+              <div>
+                <p class="cv-box-title" data-i18n="cvBoxTitle">Curriculum Vitae (PDF)</p>
+                <p class="cv-box-sub" data-i18n="cvBoxSub">Original Vietnamese CV document</p>
+              </div>
+              <a
+                href="./Ph%E1%BA%A1m%20Minh%20Ti%E1%BB%87p%20-%20CV.pdf"
+                download="Pham-Minh-Tiep-CV.pdf"
+                class="btn btn-primary btn-sm"
+                data-i18n="downloadCv"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form-panel" id="contact-form" novalidate>
+            <h3 class="contact-panel-title" data-i18n="formTitle">Draft an Inquiry</h3>
+            <p class="form-helper" data-i18n="formHelper">
+              Compose your message below to open a pre-filled draft in your email client addressed to tieppm.work@gmail.com.
+            </p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name" data-i18n="formNameLabel">Your Name</label>
+                <input type="text" id="sender-name" name="name" required autocomplete="name" placeholder="Your full name" aria-describedby="error-sender-name" />
+                <p class="field-error" id="error-sender-name" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="sender-org" data-i18n="formOrgLabel">Company / Organization</label>
+                <input type="text" id="sender-org" name="organization" autocomplete="organization" placeholder="Optional" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject" data-i18n="formSubjectLabel">Subject</label>
+              <input type="text" id="sender-subject" name="subject" required placeholder="Talent Acquisition Intern Opportunity" aria-describedby="error-sender-subject" />
+              <p class="field-error" id="error-sender-subject" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message" data-i18n="formMessageLabel">Message</label>
+              <textarea id="sender-message" name="message" rows="4" required placeholder="Share role details or interview availability..." aria-describedby="error-sender-message"></textarea>
+              <p class="field-error" id="error-sender-message" role="alert"></p>
+            </div>
+
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="formSubmitBtn">Open Email Draft</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Case Study Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-category" id="modal-category"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close case study details">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Phạm Minh Tiệp. <span data-i18n="footerNote">All credentials verified from CV.</span>
+      </p>
+      <div class="footer-links">
+        <a href="mailto:tieppm.work@gmail.com">tieppm.work@gmail.com</a>
+        <a href="https://www.linkedin.com/in/tieppham/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#hero" data-i18n="backToTop">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
